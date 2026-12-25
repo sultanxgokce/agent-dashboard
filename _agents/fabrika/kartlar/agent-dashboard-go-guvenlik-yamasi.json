@@ -14,13 +14,17 @@
   "sultan": false,
   "kanit_nerede": "",
   "oda": "code",
-  "durum": "acik",
+  "durum": "bitti",
   "gecmis": [
     {
       "zaman": "2026-11-10T11:25:18+03:00",
       "olay": "daralt",
       "kalan_kart": "agent-dashboard-go-guvenlik-yamasi-kalan",
       "tur_sifir": 3
+    },
+    {
+      "zaman": "2026-11-10T11:38:38+03:00",
+      "olay": "bitti"
     }
   ],
   "canli_gerekir": false,
@@ -50,6 +54,11 @@
     {
       "zaman": "2026-11-10T11:23:50+03:00",
       "olay": "goz",
+      "sonuc": "yazıldı"
+    },
+    {
+      "zaman": "2026-11-10T11:38:41+03:00",
+      "olay": "bitti",
       "sonuc": "yazıldı"
     }
   ],
@@ -94,5 +103,14 @@
       "tur_sifir": 3,
       "oturum": "msg_01M728Y0J2V0NFW07X6TX5E5AR"
     }
-  ]
+  ],
+  "canli_kanit": "yok",
+  "bitis": "2026-11-10T11:38:38+03:00",
+  "pr": "8",
+  "puan": {
+    "kod": 5,
+    "dogru": "E",
+    "tur": 4
+  },
+  "kanit_var": true
 }
